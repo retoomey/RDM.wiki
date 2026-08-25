@@ -1,6 +1,6 @@
 # RDM System Binaries
 
-This document describes the core executables comprising the RDM (Reliable Data Movement) system. The tools are divided into three main categories: Daemon & Networking, Product Queue Operations, and System Utilities.
+This document describes the core executables comprising the RDM (Remote Data Manager) system. The tools are divided into three main categories: Daemon & Networking, Product Queue Operations, and System Utilities.
 
 ## Core Daemon & Networking
 
